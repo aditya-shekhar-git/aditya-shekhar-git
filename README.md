@@ -27,6 +27,10 @@
   <a href="https://aditya-shekhar.vercel.app" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white" />
   </a>
+
+  <a href="https://leetcode.com/Aditya-Shekhar/" target="_blank">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+  </a>
 </p>
 ---
 
